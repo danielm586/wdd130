@@ -133,19 +133,21 @@ section {
 }
 
 .adventures {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    display: flex;
+    flex-wrap: wrap;
     gap: 12px;
     padding: 8px 16px 16px;
 }
 
 .adventures h2 {
-    grid-column: 1 / -1;
+    flex-basis: 100%;
     margin: 0;
     text-align: center;
 }
 
 .adventures figure {
+    flex: 1 1 220px;
+    min-width: 0;
     margin: 0;
     text-align: center;
 }
@@ -389,6 +391,225 @@ footer > p {
     font-weight: 700;
 }
 
+.home-hero {
+    position: relative;
+    margin: 16px;
+}
+
+.home-hero > img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    background-color: rgb(18 59 74 / 82%);
+    color: #fff;
+}
+
+.home-hero article {
+    position: absolute;
+    top: 88px;
+    left: 16px;
+    right: 16px;
+    margin: 0;
+    padding: 16px;
+    background-color: rgb(230 181 102 / 94%);
+    color: var(--accent1-color);
+}
+
+.home-hero article img {
+    float: right;
+    width: 125px;
+    height: auto;
+    margin: 0 0 8px 16px;
+    border: 2px solid var(--secondary-color);
+}
+
+.home-hero article p {
+    margin: 0;
+    padding: 4px;
+    line-height: 1.4;
+}
+
+.home-hero h1,
+.home-hero article {
+    box-sizing: border-box;
+}
+
+.home-hero .home-button {
+    margin: 8px 4px 4px;
+}
+
+.home-button {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 16px;
+    border: 2px solid #fff;
+    background-color: var(--primary-color);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.home-button:hover,
+.home-button:focus {
+    background-color: var(--accent1-color);
+    color: #fff;
+    border-color: var(--secondary-color);
+}
+
+.home-introduction,
+.trips-heading,
+.available-equipment,
+.trips-contact {
+    border: 1px solid var(--secondary-color);
+}
+
+.home-introduction {
+    display: grid;
+    grid-template-columns: 1fr minmax(200px, 40%);
+    align-items: center;
+    gap: 16px;
+}
+
+.home-introduction h2 {
+    margin: 0 0 8px;
+}
+
+.home-introduction p {
+    margin: 0;
+    padding: 0;
+}
+
+.home-introduction img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.home-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 8px 16px 16px;
+    border: 1px solid var(--secondary-color);
+}
+
+.home-features h2 {
+    flex-basis: 100%;
+    margin: 0;
+    text-align: center;
+}
+
+.home-features figure {
+    flex: 1 1 220px;
+    min-width: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.home-features img {
+    display: block;
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.home-features figcaption {
+    padding: 8px 4px 0;
+}
+
+.home-features figcaption h3 {
+    margin: 0 0 4px;
+}
+
+.home-features figcaption p {
+    margin: 0;
+    padding: 0 4px 8px;
+}
+
+.newsletter {
+    border: 1px solid var(--secondary-color);
+}
+
+.newsletter form {
+    display: grid;
+    grid-template-columns: auto minmax(120px, 1fr) auto minmax(180px, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+}
+
+.newsletter input {
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid #7b8588;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.newsletter button {
+    padding: 9px 16px;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    background-color: var(--primary-color);
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.trip-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    border: 1px solid var(--secondary-color);
+}
+
+.trip-list article {
+    text-align: center;
+}
+
+.trip-list img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.available-equipment ul {
+    margin: 8px 24px 16px;
+}
+
+.trip-table-section {
+    border: 1px solid var(--secondary-color);
+}
+
+.trip-table-section table {
+    width: calc(100% - 32px);
+    margin: 0 16px 16px;
+    border-collapse: collapse;
+}
+
+.trip-table-section th,
+.trip-table-section td {
+    padding: 10px;
+    border: 1px solid #7b8588;
+    text-align: left;
+}
+
+.trip-table-section th {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
 @media (max-width: 700px) {
     header {
         grid-template-columns: 1fr;
@@ -412,8 +633,16 @@ footer > p {
         height: auto;
     }
 
-    .adventures {
-        grid-template-columns: repeat(2, 1fr);
+    .trip-list {
+        grid-template-columns: 1fr;
+    }
+
+    .home-introduction {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter form {
+        grid-template-columns: 1fr;
     }
 
     .contact-details {
