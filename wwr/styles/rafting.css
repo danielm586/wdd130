@@ -146,7 +146,7 @@ section {
 }
 
 .adventures figure {
-    flex: 1 1 220px;
+    flex: 1 1 0;
     min-width: 0;
     margin: 0;
     text-align: center;
@@ -680,8 +680,8 @@ footer > p {
         border-bottom: 1px solid var(--primary-color);
     }
 
-    .adventures {
-        grid-template-columns: 1fr;
+    .adventures figure {
+        flex-basis: 100%;
     }
 
     .form-field {
