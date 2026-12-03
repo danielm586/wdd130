@@ -201,6 +201,11 @@ section {
     color: var(--accent1-color);
 }
 
+.hero article h2,
+.home-hero article h2 {
+    margin: 0 0 8px;
+}
+
 /* Make only the small article picture float to the right. */
 .hero article img {
     float: right;
