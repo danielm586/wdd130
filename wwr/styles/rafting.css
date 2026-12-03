@@ -168,7 +168,11 @@ section {
     font-size: 0.85rem;
 }
 
-.hero,
+.hero {
+    position: relative;
+    margin: 16px;
+}
+
 .home-hero {
     position: relative;
     margin: 16px;
@@ -181,9 +185,16 @@ section {
     height: auto;
 }
 
-.hero h1,
+.hero h1 {
+    position: absolute;
+}
+
 .home-hero h1 {
     position: absolute;
+}
+
+.hero h1,
+.home-hero h1 {
     top: 20px;
     left: 0;
     width: 100%;
@@ -193,9 +204,16 @@ section {
     color: var(--surface-color);
 }
 
-.hero article,
+.hero article {
+    position: absolute;
+}
+
 .home-hero article {
     position: absolute;
+}
+
+.hero article,
+.home-hero article {
     top: 88px;
     left: 16px;
     right: 16px;
@@ -210,9 +228,16 @@ section {
     margin: 0 0 8px;
 }
 
-.hero article img,
+.hero article img {
+    float: right;
+}
+
 .home-hero article img {
     float: right;
+}
+
+.hero article img,
+.home-hero article img {
     width: 125px;
     height: auto;
     margin: 0 0 8px 16px;
