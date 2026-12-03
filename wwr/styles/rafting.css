@@ -5,11 +5,15 @@
     --secondary-color: #e6b566;
     --accent1-color: #1f2933;
     --accent2-color: #eaf4f4;
+    --page-background: #f7faf9;
+    --surface-color: #fff;
+    --border-color: #7b8588;
+    --hero-heading-background: rgb(18 59 74 / 82%);
+    --hero-article-background: rgb(230 181 102 / 94%);
     --heading-font: Georgia, "Times New Roman", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
 
-/* First, clear the browser default spacing so everything fit start clean. */
 * {
     margin: 0;
     padding: 0;
@@ -19,7 +23,7 @@
 body {
     font-family: var(--body-font);
     color: var(--accent1-color);
-    background-color: #f7faf9;
+    background-color: var(--page-background);
 }
 
 header,
@@ -164,40 +168,40 @@ section {
     font-size: 0.85rem;
 }
 
-/* The hero div na the reference point for the heading and article. */
-.hero {
+.hero,
+.home-hero {
     position: relative;
     margin: 16px;
 }
 
-/* Make the hero picture fill the full width without stretching am. */
-.hero > img {
+.hero > img,
+.home-hero > img {
     display: block;
     width: 100%;
     height: auto;
 }
 
-/* Put the heading on top of the hero picture. */
-.hero h1 {
+.hero h1,
+.home-hero h1 {
     position: absolute;
     top: 20px;
     left: 0;
     width: 100%;
     padding: 16px;
     text-align: center;
-    background-color: rgb(18 59 74 / 82%);
-    color: #fff;
+    background-color: var(--hero-heading-background);
+    color: var(--surface-color);
 }
 
-/* Position the company message over the picture. */
-.hero article {
+.hero article,
+.home-hero article {
     position: absolute;
     top: 88px;
     left: 16px;
     right: 16px;
     margin: 0;
     padding: 16px;
-    background-color: rgb(230 181 102 / 94%);
+    background-color: var(--hero-article-background);
     color: var(--accent1-color);
 }
 
@@ -206,8 +210,8 @@ section {
     margin: 0 0 8px;
 }
 
-/* Make only the small article picture float to the right. */
-.hero article img {
+.hero article img,
+.home-hero article img {
     float: right;
     width: 125px;
     height: auto;
@@ -215,8 +219,8 @@ section {
     border: 2px solid var(--secondary-color);
 }
 
-/* Give the article text better spacing. */
-.hero article p {
+.hero article p,
+.home-hero article p {
     margin: 0;
     padding: 4px;
     line-height: 1.4;
@@ -227,7 +231,7 @@ footer {
     align-items: center;
     justify-content: space-between;
     padding: 12px 16px;
-    background-color: #fff;
+    background-color: var(--surface-color);
     border: 1px solid var(--primary-color);
 }
 
@@ -305,7 +309,7 @@ footer > p {
 .form-field textarea {
     width: 100%;
     padding: 8px;
-    border: 1px solid #7b8588;
+    border: 1px solid var(--border-color);
     border-radius: 4px;
     font: inherit;
 }
@@ -350,7 +354,7 @@ footer > p {
     border: 1px solid var(--primary-color);
     border-radius: 4px;
     background-color: var(--primary-color);
-    color: #fff;
+    color: var(--surface-color);
     font: inherit;
     font-weight: 700;
     cursor: pointer;
@@ -363,7 +367,7 @@ footer > p {
 
 .employee-section {
     border: 1px solid var(--secondary-color);
-    background-color: #fff;
+    background-color: var(--surface-color);
 }
 
 .employee-section h2 {
@@ -396,58 +400,6 @@ footer > p {
     font-weight: 700;
 }
 
-.home-hero {
-    position: relative;
-    margin: 16px;
-}
-
-.home-hero > img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-.home-hero h1 {
-    position: absolute;
-    top: 20px;
-    left: 0;
-    width: 100%;
-    padding: 16px;
-    text-align: center;
-    background-color: rgb(18 59 74 / 82%);
-    color: #fff;
-}
-
-.home-hero article {
-    position: absolute;
-    top: 88px;
-    left: 16px;
-    right: 16px;
-    margin: 0;
-    padding: 16px;
-    background-color: rgb(230 181 102 / 94%);
-    color: var(--accent1-color);
-}
-
-.home-hero article img {
-    float: right;
-    width: 125px;
-    height: auto;
-    margin: 0 0 8px 16px;
-    border: 2px solid var(--secondary-color);
-}
-
-.home-hero article p {
-    margin: 0;
-    padding: 4px;
-    line-height: 1.4;
-}
-
-.home-hero h1,
-.home-hero article {
-    box-sizing: border-box;
-}
-
 .home-hero .home-button {
     margin: 8px 4px 4px;
 }
@@ -456,9 +408,9 @@ footer > p {
     display: inline-block;
     margin-top: 8px;
     padding: 10px 16px;
-    border: 2px solid #fff;
+    border: 2px solid var(--surface-color);
     background-color: var(--primary-color);
-    color: #fff;
+    color: var(--surface-color);
     font-weight: 700;
     text-decoration: none;
 }
@@ -466,7 +418,7 @@ footer > p {
 .home-button:hover,
 .home-button:focus {
     background-color: var(--accent1-color);
-    color: #fff;
+    color: var(--surface-color);
     border-color: var(--secondary-color);
 }
 
@@ -555,7 +507,7 @@ footer > p {
 .newsletter input {
     min-width: 0;
     padding: 8px;
-    border: 1px solid #7b8588;
+    border: 1px solid var(--border-color);
     border-radius: 4px;
     font: inherit;
 }
@@ -565,7 +517,7 @@ footer > p {
     border: 1px solid var(--primary-color);
     border-radius: 4px;
     background-color: var(--primary-color);
-    color: #fff;
+    color: var(--surface-color);
     font: inherit;
     font-weight: 700;
     cursor: pointer;
@@ -611,13 +563,13 @@ footer > p {
 .trip-table-section th,
 .trip-table-section td {
     padding: 10px;
-    border: 1px solid #7b8588;
+    border: 1px solid var(--border-color);
     text-align: left;
 }
 
 .trip-table-section th {
     background-color: var(--primary-color);
-    color: #fff;
+    color: var(--surface-color);
 }
 
 @media (max-width: 700px) {
